@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "167206772995",
+    "project_id": "pet-finder-app-a1e59",
+    "storage_bucket": "pet-finder-app-a1e59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167206772995:android:31716cc4ed6e5fc89c0936",
+        "android_client_info": {
+          "package_name": "com.example.pet_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzRwacDYffoaXC3bRATi7QbMMsCYVPWnM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
